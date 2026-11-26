@@ -1,0 +1,7 @@
+date,event,cap_pct,cap_in_force_until,instrument,source_url
+2020-11,Temporary 2% cap put in place during the COVID-19 pandemic,2,,Temporary pandemic measure,https://news.novascotia.ca/en/2023/03/22/rent-cap-extended
+2021,Interim Residential Rental Increase Cap Act enacted (2021 c. 22) with a 2% cap,2,,Statute,https://nslegislature.ca/sites/default/files/legc/statutes HTML/interim residential rental increase cap.htm
+2022-02,Cap extended to December 31 2023,2,2023-12-31,Statute amendment,https://news.novascotia.ca/en/2023/03/22/rent-cap-extended
+2023-03-22,Amendment (2023 c. 7) introduced: cap extended to end of 2025 and set by regulation at 5% from January 1 2024,5,2025-12-31,Statute amendment + regulation,https://news.novascotia.ca/en/2023/03/22/rent-cap-extended
+2024-09-20,Royal Assent to 2024 c. 12: 5% written into the Act for 2026 and 2027; Act ceases after December 31 2027,5,2027-12-31,Statute amendment,https://nslegislature.ca/node/129907
+2027-12-31,Scheduled expiry of the cap (s. 7); tenant applications under s. 5 continue until December 31 2028,,,,https://nslegislature.ca/sites/default/files/legc/statutes HTML/interim residential rental increase cap.htm

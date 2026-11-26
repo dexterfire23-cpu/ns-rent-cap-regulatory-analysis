@@ -1,0 +1,33 @@
+{
+  "_note": "All assumptions are illustrative and documented in analysis/Regulatory_Impact_Analysis.md. Edit and re-run model/rent_scenarios.py.",
+  "start_year": 2025,
+  "end_year": 2032,
+  "policy_start_year": 2028,
+  "sitting_rent_2025": {
+    "value": 1821,
+    "derivation": "CMHC Halifax average 2-bedroom rent 2024 ($1,707) grown by the 2025 fixed-sample increase (6.7%)"
+  },
+  "market_rent_2025": {
+    "value": 2058,
+    "derivation": "CMHC Halifax average 2-bedroom turnover rent, October 2025"
+  },
+  "statutory_cap_2026_2027_pct": 5.0,
+  "cpi_pct": {
+    "base": 2.5,
+    "high": 4.5,
+    "low": 2.0,
+    "_note": "Annual NS CPI assumed constant from 2027; guideline for year t uses CPI of year t-1"
+  },
+  "market_rent_growth_pct": {
+    "base": 3.0,
+    "high": 6.0,
+    "low": 1.0
+  },
+  "guideline_floor_pct": 2.0,
+  "guideline_ceiling_pct": 5.0,
+  "expiry_convergence_share": {
+    "base": 1.0,
+    "low": 0.5,
+    "_note": "Share of the gap to market rent that a landlord closes at the first renewal after the cap expires"
+  }
+}

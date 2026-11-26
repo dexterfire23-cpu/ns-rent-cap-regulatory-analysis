@@ -1,0 +1,9 @@
+option,tenant_type,rent_2032,paid_2028_2032,saving_vs_expiry,real_rent_change_2027_2032_pct
+A,fixed_term,2531.1,143272.3,0.0,2.5
+A,periodic,2531.1,143272.3,0.0,11.4
+B,fixed_term,2531.1,143272.3,0.0,2.5
+B,periodic,2531.1,139403.7,3868.6,11.4
+C,fixed_term,2531.1,143272.3,0.0,2.5
+C,periodic,2271.5,129800.4,13471.8,0.0
+D,fixed_term,2470.2,141158.6,2113.6,0.0
+D,periodic,2271.5,129800.4,13471.8,0.0

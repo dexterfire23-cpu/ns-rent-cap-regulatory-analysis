@@ -1,0 +1,9 @@
+indicator,year,value,unit,source,source_url
+Average 2-bedroom rent (purpose-built),2024,1707,CAD/month,CMHC Rental Market Report 2024 via CBC,https://www.cbc.ca/lite/story/1.7412375
+Average 2-bedroom rent growth (fixed sample),2024,3.8,percent,CMHC Rental Market Report 2024 via CBC,https://www.cbc.ca/lite/story/1.7412375
+Vacancy rate (purpose-built),2024,2.1,percent,CMHC Rental Market Report 2024 via CBC,https://www.cbc.ca/lite/story/1.7412375
+Average 2-bedroom rent growth (fixed sample),2025,6.7,percent,CMHC 2026 mid-year rental market update via Global News,https://globalnews.ca/news/11906519/cmhc-halifax-mid-year-rental-market-update/
+Vacancy rate (purpose-built),2025,2.7,percent,CMHC 2026 mid-year rental market update via Global News,https://globalnews.ca/news/11906519/cmhc-halifax-mid-year-rental-market-update/
+Average 2-bedroom turnover rent (October),2024,2116,CAD/month,CMHC Rental Market Report 2025 (Figure 1),https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres
+Average 2-bedroom turnover rent (October),2025,2058,CAD/month,CMHC Rental Market Report 2025 (Figure 1),https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres
+Average asking rent 2-bedroom (all listings),2025Q3,2310,CAD/month,Statistics Canada quarterly rent statistics via NS Finance and Treasury Board,https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=21545
